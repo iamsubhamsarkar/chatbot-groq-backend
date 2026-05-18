@@ -1,0 +1,10 @@
+/home/bob/SpringBootPractise/Chatbot/src/main/java/com/example/chatbot/dto/ChatRequest.java
+/home/bob/SpringBootPractise/Chatbot/src/main/java/com/example/chatbot/service/llm/LlmResponse.java
+/home/bob/SpringBootPractise/Chatbot/src/main/java/com/example/chatbot/exception/GlobalExceptionHandler.java
+/home/bob/SpringBootPractise/Chatbot/src/main/java/com/example/chatbot/config/WebConfig.java
+/home/bob/SpringBootPractise/Chatbot/src/main/java/com/example/chatbot/service/llm/LlmRequest.java
+/home/bob/SpringBootPractise/Chatbot/src/main/java/com/example/chatbot/controller/ChatController.java
+/home/bob/SpringBootPractise/Chatbot/src/main/java/com/example/chatbot/dto/ChatResponse.java
+/home/bob/SpringBootPractise/Chatbot/src/main/java/com/example/chatbot/service/AiChatService.java
+/home/bob/SpringBootPractise/Chatbot/src/main/java/com/example/chatbot/exception/LlmApiException.java
+/home/bob/SpringBootPractise/Chatbot/src/main/java/com/example/chatbot/ChatbotApplication.java

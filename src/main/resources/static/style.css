@@ -1,0 +1,103 @@
+:root {
+    --body-bg: #f4f4f9;
+    --chat-bg: #ffffff;
+    --user-bubble-bg: #007bff;
+    --user-bubble-text: #ffffff;
+    --ai-bubble-bg: #e9ecef;
+    --ai-bubble-text: #333333;
+    --input-bg: #ffffff;
+    --input-text: #333;
+    --border-color: #dddddd;
+    --shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    background-color: var(--body-bg);
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+#chat-container {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.message-bubble {
+    max-width: 70%;
+    padding: 10px 15px;
+    border-radius: 18px;
+    line-height: 1.5;
+    word-wrap: break-word;
+}
+
+.user-message {
+    background-color: var(--user-bubble-bg);
+    color: var(--user-bubble-text);
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+}
+
+.ai-message {
+    background-color: var(--ai-bubble-bg);
+    color: var(--ai-bubble-text);
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+}
+
+#input-form {
+    display: flex;
+    padding: 15px;
+    background-color: var(--body-bg);
+    border-top: 1px solid var(--border-color);
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.05);
+}
+
+#message-input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 25px;
+    font-size: 16px;
+    background-color: var(--input-bg);
+    color: var(--input-text);
+    margin-right: 10px;
+}
+
+#message-input:focus {
+    outline: none;
+    border-color: var(--user-bubble-bg);
+    box-shadow: 0 0 0 2px rgba(0,123,255,0.25);
+}
+
+#send-btn {
+    padding: 12px 20px;
+    background-color: var(--user-bubble-bg);
+    color: var(--user-bubble-text);
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+#send-btn:hover {
+    background-color: #0056b3;
+}
+
+#send-btn:disabled {
+    background-color: #a9a9a9;
+    cursor: not-allowed;
+}
+.thinking-bubble {
+    composes: ai-message;
+    font-style: italic;
+    color: #6c757d;
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main id="chat-container">
+        <!-- Messages will be appended here -->
+        <article class="message-bubble ai-message">
+            <p>Hello! How can I help you today?</p>
+        </article>
+    </main>
+
+    <form id="input-form">
+        <input type="text" id="message-input" placeholder="Type your message..." required maxlength="2000">
+        <button type="submit" id="send-btn">Send</button>
+    </form>
+
+    <script src="app.js"></script>
+</body>
+</html>
